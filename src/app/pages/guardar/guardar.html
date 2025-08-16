@@ -1,0 +1,14 @@
+<p>guarda!</p>
+
+<form (ngSubmit)="guardar(formulario) " #formulario="ngForm">
+    <h3>INGRESE SU CEDULA</h3>
+    <input type="text" placeholder="id" name="id" [(ngModel)]="id">
+    <br>
+    <h3>INGRESE SU NOMBRE</h3>
+    <input type="text" placeholder="nombre" name="nombre" [(ngModel)]="nombre" >
+    <br>
+    <h3>INGRESE SU EDAD</h3>
+    <input type="text" placeholder="edad" name="edad" [(ngModel)]="edad" >
+    <br>
+  <button type="submit" [disabled]="!formulario.valid">Guardar</button>
+</form>
