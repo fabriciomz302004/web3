@@ -26,5 +26,13 @@ deleteUser(id: any):Observable<any>{
   return this.http.delete(this.API_USER+"/"+id)
 }
 
+//editar
+updateUsuario(usuario: any): Observable<any> {
+  return this.http.put(this.API_USER + "/" + usuario.id, usuario);
+}
 
+//traer un usuario
+getUsuario(id: any): Observable<any> {
+  return this.http.get(this.API_USER + "/" + id);
+}
 }

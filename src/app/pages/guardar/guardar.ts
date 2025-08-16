@@ -13,14 +13,14 @@ export class Guardar {
 
   id: string = "";
   nombre: string = "";
-  edad: number = 0;
+  edad: number = 0
 
   guardar(usuario : any){
     console.log(usuario.value);
     this.servicio.postUser(usuario.value).subscribe();
     this.id = ""
     this.nombre = ""
-    this.edad = 0;
+    this.edad = 0
 
   }
 

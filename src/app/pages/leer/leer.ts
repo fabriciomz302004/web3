@@ -1,9 +1,10 @@
 import { Component, inject } from '@angular/core';
 import { Usuario } from '../../services/usuario';
+import { RouterLink } from '@angular/router';
 
 @Component({
   selector: 'app-leer',
-  imports: [],
+  imports: [RouterLink],
   templateUrl: './leer.html',
   styleUrl: './leer.css'
 })

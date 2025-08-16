@@ -1,0 +1,8 @@
+<p>guardar</p>
+<form (ngSubmit)="editar( formulario )" #formulario="ngForm">
+    <input type="text" placeholder="id" name="id" [(ngModel)]="id" >
+    <input type="text" placeholder="nombre" name="nombre" [(ngModel)]="nombre">
+    <input type="text" placeholder="edad" name="edad" [(ngModel)]="edad">
+    <br>
+    <button type="submit">Editar</button>
+</form>
